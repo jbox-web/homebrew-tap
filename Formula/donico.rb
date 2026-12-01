@@ -9,23 +9,23 @@ class Donico < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/jbox-web/donico/releases/download/v3.5.1/donico_3.5.1_darwin_amd64.tar.gz"
-      sha256 "b52c89c0f81b7794ad8961035bc5399f1ca17c2ac1ca06b26c593d749d6da009"
+      url "https://github.com/jbox-web/donico/releases/download/v4.0.0/donico_4.0.0_darwin_amd64.tar.gz"
+      sha256 "667b8b8463d708b0290916b205db987a8c162fa6acb95b8761bc560a8d2bee24"
     end
     on_arm do
-      url "https://github.com/jbox-web/donico/releases/download/v3.5.1/donico_3.5.1_darwin_arm64.tar.gz"
-      sha256 "ef5fc97abb9168cb000c07ec944e9465e805a1bce034e5ae2610d7b81cabcc6e"
+      url "https://github.com/jbox-web/donico/releases/download/v4.0.0/donico_4.0.0_darwin_arm64.tar.gz"
+      sha256 "b6447dc0142265d76de561295c6edbe54cddba9ccbee13361ff23f4b7adb58bc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jbox-web/donico/releases/download/v3.5.1/donico_3.5.1_linux_amd64.tar.gz"
-      sha256 "520dd3614b8617ee777419783baa352fd3b89895c7ca481926725562cf73affc"
+      url "https://github.com/jbox-web/donico/releases/download/v4.0.0/donico_4.0.0_linux_amd64.tar.gz"
+      sha256 "7efd6231cd6d414b0db0549cf2aea956ad5d4704ef729268509e8247b39ca980"
     end
     on_arm do
-      url "https://github.com/jbox-web/donico/releases/download/v3.5.1/donico_3.5.1_linux_arm64.tar.gz"
-      sha256 "f9ac13279123bc3a84c2d0dd20cc6ee26a568c02449e71905180a1caff2255f3"
+      url "https://github.com/jbox-web/donico/releases/download/v4.0.0/donico_4.0.0_linux_arm64.tar.gz"
+      sha256 "47a48af6aca0a7a3be8f6befbfe82457e5fed6c3b038d66fa603635cb91863e8"
     end
   end
 
