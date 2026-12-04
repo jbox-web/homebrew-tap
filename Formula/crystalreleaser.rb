@@ -9,23 +9,23 @@ class Crystalreleaser < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.4.0/crystalreleaser_0.4.0_darwin_amd64.tar.gz"
-      sha256 "ad7fcc52dd3aa50ea0e481a62e0184c0f15542262c9e367a76e8cbae15a14965"
+      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.5.0/crystalreleaser_0.5.0_darwin_amd64.tar.gz"
+      sha256 "d40c88c42ac8e97f97991f18c8799de0abf4f460c8186b21747900807c2b3eb2"
     end
     on_arm do
-      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.4.0/crystalreleaser_0.4.0_darwin_arm64.tar.gz"
-      sha256 "364f859013cd61de7c6c5061f0d8ab77475f3b59f58adf71340167f66d6c567a"
+      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.5.0/crystalreleaser_0.5.0_darwin_arm64.tar.gz"
+      sha256 "14ae019100235ba8ac41fb4a34144b0e3da3808f9ff9a3ac651dfb47d5224311"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.4.0/crystalreleaser_0.4.0_linux_amd64.tar.gz"
-      sha256 "3ba94a452d843bba36951591a7b5cef94ac568987b86729cc7437d9d05573eb3"
+      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.5.0/crystalreleaser_0.5.0_linux_amd64.tar.gz"
+      sha256 "1d24af71e74e18a0079f7950a2d54146c23e3a71333082a55cb341d730032600"
     end
     on_arm do
-      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.4.0/crystalreleaser_0.4.0_linux_arm64.tar.gz"
-      sha256 "093abe9e1b030448f134ead9bb86b6342f1e73e4e98fe61d34d258459bb11ae6"
+      url "https://github.com/jbox-web/crystalreleaser/releases/download/v0.5.0/crystalreleaser_0.5.0_linux_arm64.tar.gz"
+      sha256 "6b1bdd9a168ff6424e0a35899a381b10f1a97dfd438cf4f65db85b7b2996a229"
     end
   end
 
